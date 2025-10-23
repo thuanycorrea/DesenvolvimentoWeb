@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Sistema de Gestão Acadêmica</title>
+</head>
+<body>
+
+  <fieldset>
+    <h3 style="background-color: rgb(204, 120, 18);">SISTEMA DE GESTÃO ACADÊMICA</h3>
+
+    <form>
+      <table>
+
+        <tr>
+          <td><label for="login">Login:</label></td>
+          <td><input type="text" name="login" id="login"></td>
+        </tr>
+
+        <tr>
+          <td><label for="senha">Senha:</label></td>
+          <td><input type="text" name="senha" id="senha"></td>
+        </tr>
+
+        <tr>
+          <td><label for="status">Status:</label></td>
+          <td>
+            <select name="status" id="status">
+              <option value="Inativo">Inativo</option>
+              <option value="Ativo">Ativo</option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Tipo:</td>
+          <td>
+            <input type="radio" name="tipo" value="Técnico"> Técnico
+            <input type="radio" name="tipo" value="Professor"> Professor
+            <input type="radio" name="tipo" value="Aluno"> Aluno
+          </td>
+        </tr>
+
+        <tr>
+          <td><label for="data">Data Criação:</label></td>
+          <td><input type="date" name="data" id="data"></td>
+        </tr>
+
+        <tr>
+          <td>Perfil:</td>
+          <td>
+            <input type="radio" name="perfil" value="Administrador"> Administrador
+            <input type="radio" name="perfil" value="Convidado"> Convidado
+          </td>
+        </tr>
+
+        <tr>
+          <td><label for="obs">Observações:</label></td>
+          <td><textarea name="obs" id="obs" cols="30" rows="4"></textarea></td>
+        </tr>
+
+        <tr>
+          <td>Módulos:</td>
+          <td>
+            <input type="checkbox" name="modulo" value="Compras"> Compras<br>
+            <input type="checkbox" name="modulo" value="Biblioteca"> Biblioteca<br>
+            <input type="checkbox" name="modulo" value="Acadêmico"> Acadêmico<br>
+            <input type="checkbox" name="modulo" value="Documentação"> Documentação<br>
+            <input type="checkbox" name="modulo" value="Recursos Humanos"> Recursos Humanos
+          </td>
+        </tr>
+
+        <tr>
+          <td colspan="2" align="center">
+            <input type="submit" value="Cadastrar">
+            <input type="reset" value="Excluir">
+          </td>
+        </tr>
+
+      </table>
+    </form>
+  </fieldset>
+
+</body>
+</html>
